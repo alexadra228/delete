@@ -1,0 +1,138 @@
+
+:root {
+    --verde: #173F3A;
+    --verde-claro: #245A50;
+    --crema: #F4F1E8;
+    --terracota: #D98B55;
+    --blanco: #FFFFFF;
+    --texto: #303B38;
+}
+
+body {
+    background-color: var(--crema);
+    color: var(--texto);
+    font-family: "Segoe UI", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-principal {
+    background-color: var(--verde);
+    padding: 15px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 21px;
+}
+
+.marca-icono {
+    background-color: var(--terracota);
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    color: #E9EEE9;
+    padding: 10px 16px;
+    margin-left: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: var(--verde-claro);
+    color: white;
+}
+
+.contenido-principal {
+    flex: 1;
+    padding-top: 35px;
+    padding-bottom: 45px;
+}
+
+h1, h2, h3 {
+    color: var(--verde);
+    font-weight: 650;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.table {
+    background-color: var(--blanco);
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: var(--verde);
+    color: white;
+    padding: 14px;
+    border: none;
+}
+
+.table tbody td {
+    padding: 13px;
+}
+
+.table tbody tr:hover {
+    background-color: #F8F5EE;
+}
+
+.btn-success {
+    background-color: var(--verde);
+    border-color: var(--verde);
+}
+
+.btn-success:hover {
+    background-color: var(--verde-claro);
+    border-color: var(--verde-claro);
+}
+
+.btn-primary {
+    background-color: var(--terracota);
+    border-color: var(--terracota);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #BD7442;
+    border-color: #BD7442;
+    color: white;
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 10px 12px;
+    border-color: #D9D6CD;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--verde-claro);
+    box-shadow: 0 0 0 0.2rem rgba(36,90,80,0.15);
+}
+
+.mensaje {
+    border-radius: 9px;
+}
+
+.pie-pagina {
+    background-color: var(--verde);
+    color: #E9EEE9;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
