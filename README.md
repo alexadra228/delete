@@ -1,9 +1,9 @@
 # Práctica Nro 2: CRUD con Flask y dos tablas relacionadas (INF-133)
 
-- **Apellidos:** Mamani Mamani
-- **Nombres:** Magaly Rosa
+- **Apellidos:** LAMPA CHOQUE 
+- **Nombres:** MALEXANDRA
 - **Paralelo:** B
-- **CI:** 13827503
+- **CI:** 11067269
 - **Fecha:** 30/11/2026
 
 ## Requisitos

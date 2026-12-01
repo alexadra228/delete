@@ -1,14 +1,21 @@
-PRÁCTICA NRO 2: CRUD CON FLASK Y DOS TABLAS RELACIONADAS (INF-133)
+# PRÁCTICA NRO 2: CRUD CON FLASK Y DOS TABLAS RELACIONADAS (INF-133)
 
-Instrucciones para ejecutar el proyecto:
-1. Iniciar los servicios Apache y MySQL en XAMPP.
-2. Abrir http://localhost/phpmyadmin e importar el archivo academico.sql.
-3. Abrir una terminal en la carpeta practica_crud_flask/.
+## Instrucciones para ejecutar el proyecto
+1. Iniciar los servicios **Apache** y **MySQL** en XAMPP.
+2. Abrir [http://localhost/phpmyadmin](http://localhost/phpmyadmin) e importar el archivo `academico.sql`.
+3. Abrir una terminal dentro de la carpeta `practica2/`, donde se encuentra el archivo `app.py`.
 4. Crear y activar el entorno virtual:
+   ```bash
    python -m venv venv
-   venv\Scripts\activate   (en Windows)
+   venv\Scripts\activate
+   ```
 5. Instalar las dependencias:
+   ```bash
    pip install -r requirements.txt
+   ```
 6. Ejecutar la aplicación:
+   ```bash
    python app.py
-7. Abrir el navegador en: http://127.0.0.1:5000
+   ```
+7. Abrir el navegador en:
+   http://127.0.0.1:5000
