@@ -1,7 +1,7 @@
 # Práctica Nro 2: CRUD con Flask y dos tablas relacionadas (INF-133)
 
 - **Apellidos:** LAMPA CHOQUE 
-- **Nombres:** MALEXANDRA
+- **Nombres:** ALEXANDRA
 - **Paralelo:** B
 - **CI:** 11067269
 - **Fecha:** 30/11/2026
